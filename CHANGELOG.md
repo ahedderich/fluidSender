@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.1](https://github.com/ahedderich/fluidSender/compare/v0.4.0...v0.4.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** patch tar and other Trivy-flagged CVEs in ui and sim-ui ([6c29fca](https://github.com/ahedderich/fluidSender/commit/6c29fcacdef7353b2e205d73e1f0e3d8f35d3fe9))
+* **deps:** patch tar and other Trivy-flagged CVEs in ui and sim-ui ([019d8de](https://github.com/ahedderich/fluidSender/commit/019d8de3e1e1e3a952ed69b3de420cf66bd34733))
+* security patches ([0df4a12](https://github.com/ahedderich/fluidSender/commit/0df4a12882c351e842b3a7f13eb48bc35d5d2458))
+
 ## [0.4.0](https://github.com/ahedderich/fluidSender/compare/v0.3.0...v0.4.0) (2026-08-16)
 
 
