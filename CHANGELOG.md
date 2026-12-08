@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.2](https://github.com/ahedderich/fluidSender/compare/v0.4.1...v0.4.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** bump happy-dom to 21.0.4 for CVE-2026-115895 ([dec9f0c](https://github.com/ahedderich/fluidSender/commit/dec9f0cb1b758e2d19aa722394f3d0c2f164899c))
+* **deps:** bump happy-dom to 21.0.4 for CVE-2026-115895 ([9fa22c6](https://github.com/ahedderich/fluidSender/commit/9fa22c68a04850d79dac91f91ed1dd6c930cc24c))
+* Security patch ([f92be3c](https://github.com/ahedderich/fluidSender/commit/f92be3c7e3f24c4482f8e1220b726a4e8351a9f8))
+
 ## [0.4.1](https://github.com/ahedderich/fluidSender/compare/v0.4.0...v0.4.1) (2026-12-08)
 
 
